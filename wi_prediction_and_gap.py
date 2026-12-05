@@ -1080,26 +1080,46 @@ def _gap_inputs(data: bytes, cfg_key: str):
     # and report missing capacity rather than inventing a value.
     return wells, facilities
 
-def _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis):
+def _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis, plant_oe=1.0):
     daily = wells[wells.date.eq(pd.Timestamp(date))].copy()
     if daily.empty:
         raise ValueError("No well profile on this date within the app forecast horizon.")
-    return GAP.calculate(daily, facilities, date, missing=missing,
-                         scenario=scenario, efficiency=efficiency, gap_basis=gap_basis)
+    table, total, audit, unknown = GAP.calculate(
+        daily, facilities, date, missing=missing, scenario=scenario,
+        efficiency=efficiency, gap_basis=gap_basis)
+    # Apply plant efficiency ONLY to the post-plant injection column.
+    # IIC stays pre-plant; this matches the original forecast constraint chain.
+    table["INJ_RATE @ OE"] *= plant_oe
+    total["INJ_RATE @ OE"] *= plant_oe
+    return table, total, audit, unknown
 
 @st.cache_data(show_spinner="Calculating system gap period averages...", max_entries=3)
 def _gap_period(data, cfg_key, start, end, missing, scenario, efficiency, gap_basis):
+    from concurrent.futures import ThreadPoolExecutor
+    import os
     wells, facilities = _gap_inputs(data, cfg_key)
-    tables, totals, reservoirs = [], [], []
-    last_audit = last_unknown = None
-    for day in pd.date_range(start, end, freq="D"):
-        table, total, last_audit, last_unknown = _gap_snapshot(
-            wells, facilities, day, missing, scenario, efficiency, gap_basis)
+    plant_oe = _cfg_from_key(cfg_key).plant_oe
+    dates = pd.date_range(start, end, freq="D")
+    # Group once rather than filtering the entire daily well-profile table
+    # for every calendar day. Independent days can be evaluated concurrently.
+    grouped = {pd.Timestamp(day): group for day, group in wells.groupby("date", sort=False)}
+    def calculate_day(day):
+        day = pd.Timestamp(day)
+        daily = grouped.get(day)
+        if daily is None or daily.empty:
+            raise ValueError(f"No well profile for {day.date()}.")
+        table, total, audit, unknown = GAP.calculate(
+            daily, facilities, day, missing=missing, scenario=scenario,
+            efficiency=efficiency, gap_basis=gap_basis)
+        table["INJ_RATE @ OE"] *= plant_oe
+        total["INJ_RATE @ OE"] *= plant_oe
         table["DATE"] = day
-        tables.append(table)
         total["DATE"] = day
-        totals.append(total)
-        reservoirs.append(GAP.reservoir_summary(last_audit))
+        return table, total, audit, unknown, GAP.reservoir_summary(audit)
+    workers = min(6, os.cpu_count() or 2, len(dates))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        outputs = list(pool.map(calculate_day, dates))
+    tables, totals, audits, unknowns, reservoirs = zip(*outputs)
     daily = pd.concat(tables, ignore_index=True)
     average = daily.groupby(["CPS", "Manifold"], as_index=False)[
         ["Wells", *GAP.FORECAST_FIELDS, *GAP.QUALITY]].mean()
@@ -1109,7 +1129,7 @@ def _gap_period(data, cfg_key, start, end, missing, scenario, efficiency, gap_ba
     reservoir_average = pd.concat(reservoirs).groupby("Reservoir", as_index=False)[
         ["RMT_TARGET", "RMT_OE", "WELL_CAPACITY", "AGREED_TARGET", "INJECTION",
          "NETWORK_POTENTIAL", "WELL_GAP_LOSS"]].mean()
-    return average, avg_total, daily, trend, last_audit, last_unknown, reservoir_average
+    return average, avg_total, daily, trend, audits[-1], unknowns[-1], reservoir_average
 
 def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
     st.header("Water Injection - System Gap Analysis")
@@ -1141,12 +1161,12 @@ def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
         with snapshot_tab:
             date = st.date_input("Analysis date", value=dates[-1].date(),
                                  min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_date")
-            table, total, audit, unknown = _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis)
+            table, total, audit, unknown = _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis, cfg.plant_oe)
             GAP.show_report(st, table, total, f"Gap analysis {date}", audit, unknown, gap_basis=gap_basis)
             if st.checkbox("Compare with another date", key="gap_compare"):
                 other = st.date_input("Comparison date", value=dates[0].date(),
                                       min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_other")
-                old, _, _, _ = _gap_snapshot(wells, facilities, other, missing, scenario, efficiency, gap_basis)
+                old, _, _, _ = _gap_snapshot(wells, facilities, other, missing, scenario, efficiency, gap_basis, cfg.plant_oe)
                 diff = table.set_index(["CPS", "Manifold"])[GAP.METRICS].subtract(
                     old.set_index(["CPS", "Manifold"])[GAP.METRICS], fill_value=0).reset_index()
                 st.dataframe(diff, width="stretch", hide_index=True)
@@ -1154,7 +1174,8 @@ def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
                                    "Date_Comparison.csv", "text/csv", key="gap_date_csv")
         with forecast_tab:
             st.caption("Period averages use the existing app's daily profiles, "
-                       "including scheduled events and well decline. No second decline is applied.")
+                       "including scheduled events and well decline. No second decline is applied. "
+                       "INJ_RATE @ OE includes the sidebar Plant OE.")
             with st.form("gap_period_form"):
                 left, right = st.columns(2)
                 start = left.date_input("Period start", value=max(dates[0].date(), pd.Timestamp(f"{cfg.report_year}-01-01").date()),
