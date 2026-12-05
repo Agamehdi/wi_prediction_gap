@@ -1028,12 +1028,13 @@ def main() -> None:
 
 GAP_PAYLOAD = 'c-q~4*>c-hmf*X-0&PbHK$(Iz%L{FKMwX>4O<T6xk}Id1&1QlmC?QP(OaRo9Dn<0u#5{LQ#Qeeh$oxrt$(-$O07%I$S9kPebeAdM;x6Z&d-ikgqeqWEFVc=zlzAM@rb+4Li`4u1cyM}Cl<{ovQ#2p!r_uDLNQ!WNv$j8-dU;gFg%{<qHylnk$I*?Kq-C5#tLcpwrDJb49K$28yokL#o@aR(dLJ?`zUD?=5$Bi5C@#XaM~@z@P4aB!4F;1%xya+ez)NQM1@x0<WmG0vTCB;VBvZfgSpB*vXH)KC46`beS*$w1-{W{%MyhGLn9X5+g_q9NqdCkL9>D+2$7^e!_s<Ro2Or;mIr(tvb-i0ZpOt>c^FN=Qd7q(ouP5v6`)$w9V*A~bkB9c_HLvoYKZ@qjC@F97qqp$U0W7S{qa=;T4V_2lc^r?i?LPhT&Z7K0F0Dp)YbS?ipN|i4rahd-;Nu~F`SaoX_k)A|Px}YQXa9%~_J8_(c=&E`w*UF3!!vwv5?v>=#mqa2(qxiN$KHXOnlo)*zdufYjYqf>G*P>YgHNZ{*Pf4mS6e%M9v>fIyW<c4ZGh1B{;MamjsdSUNMQ3a?=+r5KL{Ow7B9a#!6QAmcX|Q)IROmBPaT-ie3!L^zH#RoySEp2PyfrCx&!pre%k+pJ0^SAd)eu){ll02_pn#Ak0(h{B<Z<_7;*(LDX{l1X;c(3{GSVp>We1~O6#FJ&;HtD?+B&{hx}$^8ehg!Z<55*ap4W)X?8^i8jfomA<&~yo)v{RQ#g=kSA{ppa_{hZ6i+uN$rKJV%rt~fKR{o(R{%c1iJw(JEnaz}Yyo>3N23eGn9WZ=e?ImmG7}&R(WnH%k)@+JT>J9={r*pf1Pg;mpRzJe%LGVAfQa(s<md_X)8f@GO6ceJXgG}t9luPc(YcFuJ_BI$<2=rZqCiKgndcu)Cdnv?)6tFf@C<0r)b6jpw*Te74~~ux-@h{_PM@iDo_2rj=;P<ZgZ<MptL3`vHMBBa^w-wb#_<H;9gPR0;xZ_*MLvpK9h!DB@h+kwD$87+!;D}7m(g?)`_cyg<Cic<l7(+?fG8h-ln+AHJZQD3c^(6KO@YjXl_A?ej_2JESqi`6^c?6>*Pq{%7g_4#gHbkyUGDmea<cJaqe#yE7SDVh<wZO|qFV$&(37}m0|~yFBzaMGkD_Uz7W3FUKK*F6d(6yZdKKLi-lB-Tn>flhW?5QZY{2)g2<-tWh(5zW(PCN_c#^)H^0y)Nic^3&2ee2FBmg>CV^XA1?Uf6L57C)^Qvz!OC<5`3k3#sF%!Afi{kt+7C{7dLcL1b3&+?+{kFprx=~uykQ_ACT7L}umAou^}pU1aP?>3+re%<n7Y@)t!_KKkjAI<|<X)7F;VVdQ$2(TTtm3M(33`X<9S*|PyhAkFD7_|2<`y2nXwega83;e&e(#0H3g~Ae=q<je5LKB8Vu(cli^Y}?i%~|0nweD15gdh0c6B+|Zc|fhg^E_M3gYA}!jx<l`3I7F{M|oLXCFMonBZ=?@IR2Lp`=_VJKYciS=R2!bIQ2u8zI+yDg%)_!b_Up{1{`aN?(#L*cxm{B4UgJ(I_p&w^+&E3<+K3X`5*Q_&_5qP9NKGEyXw;um>CRKpXM^;364(we0uWdPbV$Hq4gRLfsj|jqbLE;{0Tcg#G@5VfXe6bC_7I9^T(R8bi7*{{m$p!z9#9ojZ)qaxKY;zd?6>fSOBfRhIjtyiI1b>Ckz320E_>0qLJ?C1d*6~3x5ZGHw|_i+zk*GPdtA>J>egJ*L84JI)Wab$jCxDfyn}|9T0yH^608cG1|aw7bVbPVwCed$#RshWK+fn;^-<IW%C<Z*BJhoE@mn2jsA@^%%Nj>{M#bQ<1w)><f9_F;6I-My!qIBC-U9t&ssV}?q&<dA;BCV+NVyVVF9ceyBv{tFhX$Zkq|Jn#qe<4S9{Litk`f72T%Xx%|srOHGw>gAcq--zh+4qa8CxK$Fi_KbAVPDr2wM`jWhxd1fpl5ha^69{H_QEy>#CQWIaw)lsEG@064d50Ebq{D(DNFUBYu4-u-rk{_{fk(+4l)IE9T#KoB%Nd%RVlcW@Dpz7qGuJ%WP)yk*L=m0BI{U4epYTVRb_=Ina{>R@5dVceq+Xm!LF;jjS98o~Owi#l`w^QX}$4*a%Ir#wE7uSHy_anhE})dMwLIL@;<!o+*+ZPfs?gn)dA&q4CLj74{yfIvzI|CVQZr@%m<?~&riDxT5B`tDxbzavVP2goLBb573MN+p2Du5Ks0WzbFWH-&O|R{JCm7y_&tE2^j(+ef$`BK?B712M9{SKlZqGR;Okr>ijj4Zi^(INduOS-?gl%j?2RmueXZA&MnP+pdTlAVTG+R#dl-;DAIfyFxLR*|1HId<!#-%m-vf3w>mTsEc!*np(b!pV|L`JURs}p{%esV*bT?Z)4E^FYvFDlFZ0$ZvyH=(S?tW>%GFnRmb(I;eWs?gkg~=0<=%H*Ahj2s#9S{#Mc04wuR0=m4EmA)<Z_y_Lp~!+YCKD_aD;HPE$uk-27?7*`@7A^uoiG6vR(}kCNpCaZ03s(E9>kMyc5=S_NsFJ2IuvufuB`Mr9B1(mih6etBc(Jji-k7<jToT%*2XqioiwCL=pBB%_nUo<XxyQU!wTt*x*P`#J`i3Fim@Z8eZhZ_|U8>R_579r}gzCkU+hAT{;=?Aedrcp$JpkcV1o^lVX--VpY}o8yFlubu<rK^xr`Dss3AL*!sMf}t6f-z;zwkz=7qqyHKQMsyhq^ZXiv0?RB!({R<kI(Z`}Rr;~_-`-yM?J$FpW$hBi0KaGvhB5M-flUqcM2bL$c9`1Al|78N`3G4#fiCED<iz|7I06Z50Ui#t!4}ahW^o3|B6j`?S{B(9_#s(rNcK>BBI4~hEP&e%MB3|VD6!nraz$AI9pWg-vx_t-0U>9@vA@JB@ZC}@K<(B)+CLb4*grXBTcp{lcObA3mD~U1-vPRVN>sq1(!Du)4TB0Wq3^J$0kEjm3`*3Nijw?iBGF9z^PZVv-(>=IviI0KLNnavKkTCoZ5HJ>Y;8k(9Lvt*<T4pAqN%2WBW)=abBM#!K$1<;MeMwQ9WsngE6(mboeySW5P>E}j?kRc;kj-TrS?>ZA3Q`;btmL%tQ!2qfZ6si%ccQzH(5-lN*{-f045B*sS)cR&#&@i$=9OHulRhThDTwB`>OA#;8qyH^iw$4(3yz4Jx0+!{X{J7SHRxP8NbFiX7@B-nc*Z>Y@tjTMqg>ws1Jn5qL>*xdD!}(;e897Fw+CwBs$80C<W4y(m9H5Zz&a4^alvAS|^Dkw@QU=q5};s4%b-!H>46vPaKKy%OzNDVP@EGeLsRZ{j46d4yp$aT*XT{$h=OCNOfY;s?N7z4u4DRu}@l^ud1%XQE};|z~~E49kjOAM%o@uzwH60d%<uTrC*I(4bcR5phRCn(bAgs603lIUNr~63z~LKVpK1Fh?<RrqS5GpL`IKPlOXlvnw0T6P>&opz@|u3iMW%MnhYI_6(;olDb6#L`Xi6u6&H(goL!}!lEf_4ox~1OPEhi&G*30j^)5=ES~Q-7@oZk+teWtLjP?*_L~4k|c#RRk#uUBFNJeWipaHcj_^m|S{sZ7@3xV3zq9A0PcUl@$Z8p_tn>bWO1e`b`AWudFzbP)K6cZ->Z=1HXtv0UfA6}29i*ZacC(1wCe#t^Tpz>KVgHEE^JiuoyEf-RMJ^o*HR$h1M!+z70YG77^G-(F@6pjZpvLsEJ<AC6T){=402=)re`}P-Twij~_qE~Hg9as3TbjU>3?U9(5-RD^zM<s?L{0<mzcW8ITwjHZ$G3;zL(KKaVw^mz4_$4a$?KDmU`@7a1?}~R3fzmLuywoErj-h%al`7G8=D--F+78ejW%LI|BSDo3%OdisXZ^I$qK-%pLy{$@uJ59ay^h-;57jq7Q$uY&>i`mDQ3<bMRV_McBpgggI4EIEJo|TQ;nUFq&yPAc)y1zmLm(xCLLKEv*7Yk<2o+v!^y%(dzJN~0@o0+PT{I!c?*WO0;`~+5K;llaad-FGUbwSY?R6LxG4;aVoJaEkJW7C>NC1L%`W|J#o+H#kVV1uGfk)ayN+_JJd2s=V3Fxl+du51KF}jGy3xF7aeHLLD5$x{9I7WdZPD^qBqK^4BMLy7NBu1)ZJOt)98;@}A%I|7{TYN+^yMfTDhj+yOkm-~svYd`N2<r^j`Z45<3=0q8Y>R@zCTLfbq?@J4?1nKQam@Te#o^c-VvOE<^s!wBh)+TN5PBPxlWC(I4neJ8anO^n%xF|*=(!8F;bUpfwydz_t*?6ljk;OERBcJJsN{NAdSj<$MC#&dile<CB+}}*7ZmY(%Sc7P&fx76&xSg2>7~GS>D07bi#TdrFi0<O#sw)Y5TU-+uUQ}P8}X{)+8V_4I!RaFh`MwDlmdN0K-XdKZ|gf5;{O8q>Ug&>@LlNbj{z<eqtzt&kar71{IVoxhQ)?W^UyYF`d`vw9*>eqLYB0OZBzR#>{dKXv>1~)9(PCC&Fmq5m|4%^+K;_6I1;0atcX)SH$VcB9N>h7LV4MQ4o;%umlVworH{8+c|l)q;MdWV;v#VeG|iLf$#Gmp$rQt}XtjYv|FuE`0&-Rn$r+rBmXOZFS(0La9=aNFov2gT2Lw;2dS!Q&#jASC;$<D-8@nGxGu+;q=L`6(*$4?jR*V}H*QUv>sqLVK8#ego7dHhQ$0<N>3NX#1A?<&M1JJMwzhKctoq(i}-g4kPBXKJf7g26S8!!*nhsWpvz-t!33O=6ES2%egJC9xeUI?fID`d|_p=Y@X{VYZxUtnM?bO~!1lghE6z_U<7D|iwE(k1y!q5o%ivs8>}IbtGqT%hka@QcMvj?io}m?kqiMdm>EkfH!J0$SASGeLx(h>*W0KoBeeXlw+ae)Z(Kv(}W|!l!Lu8+rnpl@)3YcB_rwq)}>U!FI^Kr*V0e<zEN0NmVHJ)~iD+{z5a?Kr}sQXgXfkRx{W}^FqVTX-}@zX#~1w<V`xB1|-t(mOF)I5HWpkR_6N<kjO!qt8mFdGy&2wkahBjHc(ryPKVEwB36SuE-3b{>)qaI?pU&~8aY<QJ#M%V4j?vsO*qx_p3if-QlS(U0O&mr00_mcEmBkI$002ZU2k}He<s$CtTFP*Lr#(1X){9DXQ}vx!$dPM=ZXHTA1Qilohliv0NN2RKT;?s@lqdxIMv;mO_o7*U5{P)5FR&e2KBVj(9=B|V)mnDceQ*2^vTg(Y2oDFW2wGh0#mE&zXqt#O*44b&ES;}@p%(exvPy@SC!AT1hS+95UKegJ7FDXF|%HKEfn6RV}qRC1Yqjph$KNx2+z{QeTpNaz$Gh#pVlm0NtVf(P#k4Ome3-#9{JORL|3SnI{(t1DV&l{P$tJH1tDPw0QEgdBCduljxC^ijiQbVY<}yE^u)K@2!~8ifvrv2`Hq{?!Jyzh{OEqd#fA$uaEb3?LI&H4nn4}mhROhz`3NI8=qZyQ{UVE-=1f8$g%BmzW<MCTjqMfVsC|RJH-QZP)1w9J(;WYXYiPO6S4^q5WTvY-e89YWE0(mpbJp!~Qy8=vx<hAy+KEux(442-v3e#X%-P9)yTPF+AIouU_#A0qTLV1QM^u_NbgA2FTvpvKe?x~swi(83&<>W5Co5+%qB;bixev^ig+f{EH_+U9YIXyI(YoS8?6B%@JX9SGU5R@r;1OCz39PL<yO(e=CpCGTjLHC+yUzLm_7LTHBvI;xMCWXUEz7k`rdjc+!Eb(1l5wW$^Fm{6B{ZYz00qGnFfuL&bZi5(QIHK#sj%-r#{^|Yaxg|2=tyjyLsvLiL&n++*0wcU%+i^V>J(jqUMh-}O30v2yT$@`KaB#kJ`XeyIESqph+IkRouVZr&j#Lz&MvQ<%r<yy6nAMrd)C$VGQUWEkNuVlot8U${sAqJ@~W7f?yXrtN5@Rh44xR+-`V~3?8H1LVW^Uo*YA6q?3xOlt(V!%Vqic4JtT`$U>u&N|5~0OV{E_iR4GcHb{o*A?OkM7U4I%+lmUE^O1uz)NEu%5^NBFOl-6N_$G@}1NAI^qL~3-`>iJvIWqtj&AziNHRkwR-0v$GW5X#B^tLN5XdmA;EHFu>3{HlVOcTE^*Kq9|Z;b0vFYZxfK01E!7^uZ-K%4o?bDucEkj9Bz>Pck6;syF?h;@;BcSuM2i;96<G5i9mpTVnl|wAH1#s_U4-+1uFZ^!v5A<z%cxCLIE=qSdQ5T;wD4MXMvLzyo55TWw3!rG|Wj<OBf~PjZ;B*5NmhiZ6-{p=5<hLRFr1$2_Udi}BcL_$K3P9iz?jY6@`SHy8_x%~zxp_u24XkPR5QR|vqS0m2g_go+BKSmS-exN$AbBT(3SQ@@O1w29k&{8$L9Lq9>c;&!W+)(S^c;Plh%D$cuGt!nQ(cJEB5zq{MV-oE2?<uf`Xb7vl3#u$&_IBU?bOd+?!m;wglyd>*+Te`z<D4GpFWDV<r1Q5!#9LD5@wg5)hspejzx_$4B2bwS~d#f*I9f16IomypEGn=YJ)%y^oc7kX^yEGwmRq;D#qgfz?eW6j?9=e+B$S8U&F^$1iNY?75y#O2B;-)gs2hHzkWqyn*-#szs^X3`hjsSwRMZOpSp<y4CoQj$>f$k{5X^~{m)!XkhtdDWTbWAxUTP^Yx<2tvL6Xdf*AfHpV_##~tV)!;@`4mvGyvn?BQj|#w#Ew&zi?%nPE(qbJuWT-9-Sey{H;i$foh-IdgM3|~XQQz4e2yZRf^^8ncR3267lm!i9J+`xgeFS8t2|53K^g`T7zUucgp!s(VEBPXhJTN<g95we`CW1>GA1rP=@O8nd(Z}FW%wXW;9pfu7$&pSJ}pRFogh%S0c_lZI<Hz>EOXbA-X}@=z=^N0<}B&^k}aD-PcONxede@P8~R1dywT4#WaUjFyl%`*HfR~GYWMuK-xL<?Y&(h!fFDT#9{|61s7sF#r@xLO3l}<Q-Amb|AOg!Sh4R+n@fHIJSDH|cPEZ(1mGn<Iuj)&@Qubl1hJ^OQamfhBu>ur_vpasUtY_7D&_-*^a^RnRJllWoyVe8Wuh<Q=YTPmo6`{SA!VwKM9*p|u#DWk3Kxvcgx6+#n4o)>Ex{U4COyU7o?x5hNMJhVI1cYn~2{e*M!30^NPn99uwd3<dx)Kj1wJ7Lp5ciS?5)T&wJc5?Zo~lq0J)qM(h*=U3q4V0Q(K6yy?QFTwB9maI*y%fgb=KHUhORq9t3xpt>nbq@uAEZ2FGtb0_3FQ?#RUp~u-B&Y-GCoq5htqN!mYh4;8?JQb3zxGuy3c`TdH>@Sg4}z>t+>yo_SLZ`LMP6Z;bu0KD|E(gl9pZt<3e`H7dlJ#)>`uB9;@}wZHu9|58>b5N*(MGJa)+6?kk@wvVOBs8O*mbKH^?2tmL+t8He1?!)sm1LnYBHTFM2L|tA<2_rN`^@rW^XBFl`AsW<72W;5wOvE2~lc}NQewS9Nn3!jR;F}|XRf!N>x{Wn-z?4y0hXHbI<wT~?6k4f*_b|~Y!aVmF%SA{mS=-}aG9dHoU#~zEE39Z`@#*5vK^~>&7-?^MnB?(qUH_elLPttZpS6J8>^^(8wJHjax510_)MX;5rEhOhaU9AungSw)w$TJu#1t5#`vt+_H%0>v6n^vo3)KH(=$WQ$T(gZAR}tc+Te~Ma*7Ba{)f*FMsvzsg9&X^NfUy#Js&+!hnwp){o8!(|C6S=TG`ex$X}dc8)v6HxB_A?tQy&t-St&sZ+S+2To(v>^FEFrcsd&j`dgGi}wTa74DF!Z`lMNU@wTz<;R<)=YSh0pJp?&CQU9ZR$@I=|x`r#~&QlVh9#=#_KUB&S@NcxJ*>Rd<9Sf6~yfVwBi6KdN}PMl%`TD0=l9QY3mj0{-K?zD`OWOINztX#wVw^Y&taq;lr?D!)W&N)2$`QzumAAI_FcKG4!n5RsAfB-Rg|MB$HcR?ToPF7(7pv`;Uwn5x@9@}+bsIp>JjAUd~!P)!5F*)*=NF0y@i7tF)KGzAU@OCyFv#_Vt9<m#By(Sm9qJ?f-iCLw&bSyFSkD%XYImPTT=>kQZ?OCHmo}-bg9!m*|0fy5l^KM~vSHuz;t4LJ~75NAjGzQ7)8s#R{3#~h{7CfJ3Ww?S~YgB5O5~V3|JsdK<amqC*lR~*sele9LE0~7`B`x$b1tY7N=ulK$Dzc8A4g1ouan|i;nO5Fu#_YNiw^PA()^W7{!hmQzlWZebCvpnd5Fn&lEZ5Hx#2(Q8y4$UAoLpiV1Tl;1&PB1PxJ;-Mt6{Ht9^uQ4C9mY9d;$)Ih7C@25rQ+K;-nsmEJK*>#j=o7kL_&g*eD0VgCSu@aH0@@qr#XjJKm+Eci5|BM>~(E{_QKhyt>Xt!c|p<R6#lgWZQSeIV~3eCQM<7gw68lj>fQ13@on|O#B8iTQ8-$yfCTga!PUE?(FvaR^74&+ZjlMS*}VG^wfkK5U=jBd)!dWQVMEjBOqL4o<MQVs#sP=Ut@aS_EJ?flhK13KVXW>EgNjZXfj!#A1#MN)wBxPTa5W&A0E#xOS^1Zus3)b-DC?8T|n22(U+Gezhl*`sZ-fOB}@6#%<sUD_!_94eC1Ez6MRbE+0OP0Bz4&o^o5T9c>DS8v%Poz-CdP7MF7UZ@LV;#x=2`!Lvr2pTn#dbX2402IOcGQwNtpWy<-o%yZdx|Z_lredJ!k*7tqb_^DWX6^YbLdPN#n7*&gbOerE^&E#>c_-+8`Q?c^GEs~{-2;Gh&$s`RPBs46GiVY$yd8SD8SzBqh$w2QMxtsX^T{p#TDyS>Bh+SG5BjoLgU&gBP;I*rdk9>&pN0Id5WJm&&CfnC@Rw|C*!wcpvo(Jqjl&ayG`z0ouSo?rTsBzFbpIY;;90BLwYc6Jb!*>(tm5w1$`O;Obz<(*SYs<?p$D6YK28F}<Zx=<0gZojRDN>WTdkgF7Jk(9dh={h@a@e`f_dtzAKYB@$iq$TvJn@xzeh{*5sU~g{b2m`%nk_H?IUg9I11^WJB=kjE@pjT!G5Uilqqe_KjK&H%<Y*D_(4d|g|c%9~g9wjSg%m=}=SmZJG0Wu6QP&!EKJwK19l$+wS0hkwpST7x$E*Qmn{uX^W@oz6X?QnZ?=M(%dsWKpbjS*-5EqyNyaC-RlJS!4eF%X&}8QX<?;k>4RgJ@d7LkReY|7x6k`|@D#9ii)0GA=Iw+iWu8C+R4MC4%sWU%_Gi8t2aUKzQEnZz1jRe9%Z&H$Hm#eDB$wL#P-a#nRpnULLrVjq$&XXLA%%q0t|1ukT(D^EZFEMOfUS#Qhq6<k6egoBXeThmc}2?04!!S?8E$vpGnl1<2iWeh||z?yro`v;3y5U2JV5#kz-z=FNum$2(7-?H;~Gz&_r4dGPk-KK(p;`u4>x8O<NR*n7FV|AKx#dwTF3mf2sc7F+rTwW?uq+#jD-)g9K*V*{ElAa2|1#I089XqTgE;v2P64v=bOE<k$}S7K*jJ#9rs2tbOA$U^01A#d$EBHW!a80Zr}jB<0ZrDr_HxL-ZBU2c7cG9&qTc~lpjbIMG$Yaxr7UC3g~oJbxjoA&$6<6Ok0f9{r#wG4&*C$yR;e#iU6?G2yuMtp9`&LR$@d8v-lRs$7e31CCE(e+7A0thmv?mpeyY9z4?ee2}#zj9b~s7&)&Vf|`Ao1ew}uYFV=j48dq?g|KVy^j3jqrJB;o^F%BU5$keO?cMhqaC6=j`Mvbay77G7vFBa1K)_*{4J5J0kdxEn05WvU{>2R=C+677y4FrpMfy=bZcF#yix1P_U=~eJJ62(YX;{UDDUBm=LaB{3St~QeaYnZ+1tItEx$$+ol^K@p4HVos8qg`8Qt_Us}BA}9D&Z6%_^1fIZndRaU6k_2~et@ejkba!SoTsydHw7P2}*}!PINU)aweSy4`#))_xZ~e2kY!TzS!`#Hw#P7=;|+8GFnDGyq7f=!N*r6_?SnMKcK3oXjd(RMVXXD?ncWIRJ5#{9`PllXz#uQ0`9V7Qk9s6=C#&oAizRiWk)&b}sFrNe*r9#S%ZuZ0=#{N`?TwR4QdvSv5N4wk_NNSGiL9kdy#m>`2l{hVcEG%vTdBJkYh6sDJ_9@`g8_Ns(Jc!-_H*eYJQb(l4G^ce$Rnv!(U42HsEFWmhYgQs=Qzd%XJ&%BTx9DB@HjlHb5{mzql&<-x~qx8Lp`y!2NE&GUZ}2}9N<-&|0l4Zm0$USEMiUGMCX9Q}Z<RX9q`M{9|xB#!UBJpyt3;j+Mg3?cn@CZ0=9liqKRk-Ic0_*VSdWnqE%n?%oN-y?b&KTVUy)*un=?tvb;!{}txvZI~-qg|F0_Ff#keEH1Q#qj6Lr_Y|l8FkqCa*J#|lccJ$-Q)ObQr9d^%t*5}C9S5$=_BA^{s;C=Y|vIJKbGD_hp~14gQOE})&Bw7+mAeDf3pMEb&s2Il=1EsMzQxe=;gbP*^4a<aYRdOR~cf(4vS`3c#Brp?d`4a;XBHc)vO0nyo;;)J@$U$>M!WN1T;+5Ed%=UyGfkKXxQgu8C*BZ7?&7W=S{Psq|5R!OiKb8(Sd+YRo6{Jv3)WXE|Q|1MvNNb`B-yPOqU^&3KG=_bzk=zs$~`TXukda{koRrEm)>@RkbWhkwMGs`qLN7^{n25RbCLOW}pK3Pk1w%4+b7#WoZ5`<#>hC0CLg6i@j$r{bi@JD$QOadYL+7Ak1Fd!YpkBPqx3R$CZXv??H;U4g&)oDFD1*39o8V%M37A1HzdCz}nVvNQ^iV@=%L(xUU4Ay5ez~mD8ILWGB4kQ6k&e9a!^Py747ctGYRkg75UI#-TVnRgcWz<9)u!ZOOGLG2<JzCh*<6H8I}8`&qdJ3W5^V_Exrk%G5zJ!}VdfKxrb8(i{XD;pJ{oP8YxEIwRz1%u)b~=djyN6VWh>ZZPp-F3#_SGsY5qIZkMm!U53PyF-79ZG(Q#Cj2jM6#SsF;vxJfg5H{Q*CJzp6R~MMv+wq^T)<o*iyG(xf;#n0l|eux8|Tp#MHNt`YCB1gw?uJw6Eh&&!wAIqDII`XHjw**umT3U8>Gl0bloMqeS+n%mkRpuF$@bFY@8Hu&TgjJd1lnaGCQ8ZI^QnJGD|-aa*$hr@9u#kIZw|??Zk>9!29lm*`YB&ZHb!%2}CbXMk3*eUSvyucFircJ!)alcki#fS9b}jvZ7qDq$E1(ydqy#GGMCp?r7sG{y_9rQ<fk6=<(wEvbrZes>bBHZp*r#V6_n|VwifY3f$1dT!*#V#qM(g{W5{Z8XpJdf#T};uCQT`t|?ko9wzDwXWoCJn>ee*(Xd+##<4KMIh+4~<Aq+T5x*_k)QBlY(y{ObKB?~4a#c;g!7YG49<<@PnV%B?^zEDPEC9!MQJ~6Xs<hRM&H>El$RgNm0bL?fvD%S$EA(mx6Ow$nO5P9@vN%qy;8;Er1r^4NfN7j#f#5Q8ZnH3vv|d%CGb%X-)lH`vmCD8rc$V`#L-tNa?CFiSNXM}**=OI5;X(m<{X}ZVYxpmx<`*C*)gp80Oc@4eXH7^w)q8Svmfl(0w-ZcsHldR&;~oK65o2s1)>u<ZkYM5t!=Xy9!4?HdJrX6+h;-?I4aHcjxgPlI>(1o4v-Ne{Bt)7y)pnhj(Z(_Eyuq0A0&`h(qER&uoeIIHR?$Vf-nvBH6^r?t?x|Z}S4qsGVM14w>Q27<c)Y$IQngMlsfo66NiuctcaC?SbEYZZ65Qk+p-Jf^Q!AeoG`J#mune!NTb(D}c&`sY`6|kBmVy5fWJn~=Sb^7s*K_IZg(=UVyQO8qL6xl?!t!ams7!Gfg-+@!e7>0Btn}527Bnd7TW;Q_4V6Y4IMy7L9au6z3Mfa44hgPjIZcKLv3PnDR%xE?<HF18fI#shHcD4na<kpn`Opww>+8!TzA~AAt9iJ@#0fL+H&X``D|Dy*8X;ItGhAu|djM+lcrYYMF7V&U1FOC#-aYBF9AgH=OCIosW;;+lq`R2oz`lujCD-+TJ|4h0112t5p;vh_Hu<-aRTXUEaWm6!d_CQU8p411pZ{iR4{%1UsRHFWG-KK45^ua=7nIi)TGzlAicH{~)oznL7dxKkv7G{L&8z0{<h$JL*4RO9J-B^H5%^|0uGp&-tykVS<16a21uS=i^H%A0#IbjYtTg5WTd4av=@x9Kc!M(cx2dBjt<+%BS#Zjei#LB+#kq+?vD#(be8x44N&Dh~hS{~wKf)DldQL2>kHNyIk{S|($45kOZTjdth(t0)#V^G-@8T6Znlp0l99f-YT9^Upj%BB<@>e)){9C}Ev}zf6JO-S9oCAw^oYO|nb-5Auh7`IZa6ote;x7O~<+_x5^BvuMr{3I@=p@EmgSS>(wd5)-3EWlLn`P~)=v=8CRo?*Vu_}PNvT`H1+6szVROTNB0<d`B^II%?>O>v7B6MN`81GTGco5Whtie~-k!i0A`}S2uv(#el_370GbDPGUn3C_Rd!2?-JDDEkNHobQZB;v;Od2MiljnCMG4T~S!a2EODCxK$tVAi<3Zqmx(d9(MS~6-dh=`Wxss~N|iw(}cRZABKF_l0x%$AKcn=IEvv_4_gDk^|aOo<@6cjF@TSmk_08<NIXRLqL2hV%Ahxd<i&S+}Si9vyoZFdGA7D|kF9yCU^(Bpa6~ew9PDQEVfzR&TjAYqXe7v64HAu6X$+lI>wk*;DaYZSI`ZEtF7RUzD@yo7X7jym<`=EFxVDPDJ++arZ}WUT^ZtVK%;jhTCuaC-_YW+GRA4B{J@b56$3}ad0JVPB8+06jPo)n$^X?WeJ=#6J_w4CmG5c*u9vyunZvmt?n+61myvn!hS7C)S>h)tH2D?KWnLK0GK5&W0RJxQlVDKM+pXAM0_cMsHwpp&raS`9MeCia{D)pq6MQBJ~fbpeu6_q#HI*w7FraNKdKb8pyv;msWx1aJH!h>oNKW>_g4#XN`Rwj4=^EfwGc<sU>T0g>PSb(?Z8fywst)^=^9cDz%Ks5k?-~;c;s&JAIJ2cFZFFOmW2w|Nl5*~__o+*M9<YAy8Rn(XRD#_@r%9T)|TJUe6OMPWHQ=PtxXq`$@U1QC$4qzy)kCHxy|BQC@<h#T)<)O?w~hpsVf0(s-j-p{^-IYoF#{+J!U7rO8W7|suwsn8`>;wrLAtg7r;>-vA>Qef>b2!bzb)CzM{bYV{(3h{!AQ2|8DFE=PoWkgf!5k0H}-F2b)e|Mn)ktfn9?@{EG5s8ovnv+E;lrzeVCXnPyj=Xi;W&_?Y(Uc9`V=5|E!k>zEgDNBww(fmogGo%yv#Nj<Mf`|50OZT;aDD7G8&=ic7d{QA`p)J$|Cr{fOg2EC#K(RsYRy={g9JZM{gjAiJ~HVjc@nA`FA`Sa(m=E%C!^UibV7f;|uG)>OaPL57Xr?Xq@Eys}2oHwq>zu6hW_Sx<8a5&9IU(LW9Wj62Zn89~<cdhmzNlW$^SWnSzKuCUD9rBgc`7U(M`bo8S;m+0W8R#DN<88mtpjRNl-MD+b$vgXcoLqXNX;c*5N3zMl(4>3)nErnB#&tvbuVwr<bk{i`7IQkR{!JA#(8su`+f=?SnP-+c{Qm`oxy+-q`)CK*X?an5`1$bk@bjNO9)E6pi;_d*i<A8i$44LEziWI6XI4Fbb9DS+|Gft%U$?|6imIhU5$b(CgT9nZg}m!*|LuEewn+=j8<y`3uPB9nV2FkD$c+BRQ8e^ZN8PZxUm~j4CQzY@wH|Cjs$bTrseT0{RsU9miXI@&_#zt+I200zv%!dgWJeF2n`Z96hNkNCAoUfSO6&!<8WFO}d>oRgUgU(1jH)CUSpwX>wcea$P}iCBD{zDXmDX&z0-zM;(q%j=rbmpx(4tzIBhUh0om3)Cj|e=!TEd?1(`w%MZe3Hk(8_Ws31jOtRUo6whP%w@JaZM6;<n8<6w^eoj8pSH*ILnlQ-r1_-yFJIt917xzxEZ~ov6O^{Z$jz?6G-@mS}|P1tr~Wz%)#$Dd+B8>xG2pzz6rmh;j+!9)5gY@9*67#Kj)%I#&ILYoc}75U%}?$3OkicZIO7k(C<n_trOBDiE16Xe-CU$-*c7Fpp;-2+TohORfWb|8#4~E>%BoxC4Dk*XzLk6H@|2Hj==tk&Nv$QA<F^Rs5Yk*oZD_`vs0mfgqQh2R<6!{pHfNiA~2pmD7dq7f*mrMIgB<xt(W81sv%Y-c=|aAa&yoYcsKq^#soK_!d$7?v`T$i8Rt&nI?^^C)ptiNV9w`#o5F{kqHtx9;rr}3=A4cfZ9EdTfqWh)Y!MC@E;FGccJ5@0ILBC{zueZBH!>Y$U|@3n?x0tf{#U6i?2uVbTGU@KVfkZ$EDKOhl>d)G5`xu)8FFj<Bx%5EP`Wyh@bwPBYh9JHCCoN$I40m^|ZLYqE|lObBLE|4mgmc>)*hC8?)KQ7}N<27vh#KS4pY(3@Nv0<)*12FPYUYJg2Z%P<m-80r%DBFQ{T>7yqZ%+1=Jx8&yoEv?#j1hrSJYu%7;`UuhZg)uIEyYk=Bz+uN!36{1eTwIuPT9*HTW*lP1rU;DnXUHcxZCGhKDtMQArxBas5D<Dny$<xZ5_%N6?4zuiQ2vW4{NpR~AiE6T&$se8%8uCq07$4MX9w2rOP}<gCUy=Zi>En{ha#v^9zgo=Nhz!mu>m(f3Nb|=P{;ET&d2N*;X635I!hi!E*0dFF{jeD_M~vo4h|!vWv4y%eeK4l@O^WKIew*&OuW$dav{KBAfhDz?#?zA|2B9hrgjD3Lz{A=ohk{V)FPQ*Y!K8$2FWA_Qv1-M}4uA>&+in}HNvj=f;M6wutaoA~!FPLv``SX%>YMpm^6NKES!%-u)^vD+_N2^oD51!j68yR6%%~9pRJS3!LI>>mMH{Qa5`Z;eI!nbQ*gTLAm8o4J+%}`Dp#kuh4jvv+y-0sVxSB*5PRvm)@KCM;^E)^jf5w`N-=S&gxV+^@TAyNE!ClJ@PG_2pe2`d>s;NU!v3ZQK4o+08W5KG{1EaXx`yylMnir>fq}?}?aQ1??!n5UNBu4<t5p4Hp7ykb#`?=&e22WKJ9iHOk>)XL6JS6L(PUuOJqPu1qm#(DH5LAJ-dDIAa%pE<Z%I)7E=dtnX@aSBfOpn3x+>z_))e|*hh>E1=8G$NlL=gSRSqFw~b?s8KJE|nnuAb>h&8Hy83}Lo>4(E8;xEdY)aK;@yt;7a3Ran1oeFX7Z-l)0qPDX!pD~0>&DW*K9M=etjPJz6$))4zLd4yhI+Avidwb1oZLluRr%26VDxLscDw{tGH)_1%|O@zYCyM7Z2PJEYx+SNwjY#KhO+>&B_SGoSRaSpn=DhGW#RhX%GuN!#%${^<^)wb7LsUpj%NSUW+$I)^e?JYNkC=b>q?o*@hEz;l*wcIM!^tSk8+ElW;&0A%Kbo-xG%MDVzIBb#1*D7}}g>xTa!EX?M=Zn(3{#h5yQ<2*kdA68SB>w&8d_(Z`FDDFEdgwHUw(&?vN{eU`4>08Lik)D!xE}4nRD0JknLm0zFfuIkPL5nCcZ`pOJdbo<?sGh9mokUSS<#IWM`GXZ@&LCa@FotWL=UOD#G0d8BxM{?QKb>+DrUMMzV`(*FgR40p<t-oKw{Y`dFgLqZ)1l84>AxQhX2$qN)madV@=AAkVnMrG{=3}y?<X|D1viI=ZaT<Td$2c$5k>-u836b3_T%Ja(m%CnN#6h*-%vvbL_?wIl%{fx~&yFBsYho4rUhnk_%(9XfQdPG;(UiTU!xOoYKic+*{53!N0ZJ2z}?!Nc(;qeXo&sAQePaB%?l{63$4)(PPP_N$6ezI6!tJBf$mc5MR&ncJADjL3Dr2bn0Q91_5N&R%vqa^qv0f**?C{bRmiNj$MfB=p`5&e0=}q<ilwwm;SZ-{U!LqN;7#Xe^R8E_Mqdr*llCdaE|YJH!EDqw_+8!n_Ajb?;B$-Yu-mID4mBOROu~2roKTY#PubuNLw@*w=9#ZzFbPpS>%#E=#)af^-trnq^e-Gvgo+DT18mD|1d+Y8J=p*Libi4!199a`f@RKH5lFNvAnqsCCB(<A+jX-_3z|His~5@baKQisqoKb*X1LEv}&#LIqBg8VkpRf<p=`^&IXHETZeL}D)J#3xcucI6ms<e$xD|Y&SXIKu4hx$%!-W+Be3FeHd<hj{;-(maWtmEW>Yplxgi!b+5=Xkg&qm-wNKuI<3jXe&p2jsW$cFz-Ca4ayds=oOpO-5SOPNPG?nr137e6C8B$#_AU1H*FblkzVurEy5lWhBs%T)DV~99s#0B)5dhEjJ-sw$I#xu&YRy*#uRlYga`HRh}=_}xm7=viJ4$*7e)J<!xk+c5gfBc(?>cc<WFg_`{L#EUXBXrdxnvpV*fIht05Os!%-0M334%bCUz+#3`?r=Res0IF)Iqe>0J6ktS&{MvoxWr2`;(<JZPu`;2EAFs(r}85h8PVL)?GegYo*;c?40g1#ODzX77B+WBmnHBqtHr>wba?tFYUGLa1jAoXKrFgIL1q*0J)po&_&uYi^rUa!x4~DvyIt#;!h`)!+=M!o0yQEgH7<MAgmtghguNim(v9QOkF9T>y1q5F8XMdoR#4})t5w_8Yhh4`z>-CgLhrtPx$pv(Cf2^{R?um|7768)BHxgNVLKQc1*8B@cC?t5Es<DIr>yd~i+DQkR=VKiuR<g>LU($ujUFI*aqM*fXKj1)>E>PwO_3a6jnAI9oTOz=b}{Awb{&qn^bQq`&p_lW=4k!{Xu?$40nWoxOfRAi84#SBFisv1K@D{o`f3gg6g{D&w^#smOr>hw$~X#8@*8D%UT(rU-6nNldc)vBFbqyl+W6xs{Gfe@-+TCbm`CXdv_3Qsq?oNxaD9BE%)!ZW(%$rCbCtb+$4tqttzv`)3jVK_Csei()48R>H5_syY=cT>>mSj1gx)z7^ZrENkgUxpO?Y*1k!3|}f_qJQ4YF*ZHE3zf@4E~@M%fhT3=-4Krf8UxhDc=Ttf<wW(J-=sY-NnFCG;X5eI+>TW8HQ;>YJ#am3ac_Ur8|Wr693{-!?$veT)hZNH2(vl}PC+$}l&|XjVAY{>(Jn=1K&rEH8H$mRBGTRaui!d=6v_5e)faD%pBTih`Ta@m8~W#rOU7b(?c^*4MpXj`j}*ANEfU+lm;p@jjL|5bs|cdj#os!)cU$)nwz9VbjQ$$ZnM&GseuA9FEpvbb;jY7dlNxCtG{J;GX^>hYR}u$83>%K$=1QLob7!3dgb=9#Bp;MBC$ml_xif@;qUb1I<)O4-yqlBSQ1em~w$CNp?s_3#8LTrVKE{wY8%x=iBWh8eJb-LmfKa`ntZc1A|LI%Hq~-xu3vfPN}7|*4JNQ96F{$nA_|}Xca20^aW|Hn{skJx3Vq9p>5U4<MCp|l_=1@V6t>8$+;MMp)+?wuWDph8hG_!aEb*Jbdv>2WDh_C8#K0alC35*8BB9zE0<2M!pm(c>0Ja#CSZUojy`Wv4q$h*vS+1)2$Rzkg1YI@t{^3Y{p8PAY!2D{Bn7GzGcl&DP7pPl?X<e8@}jV9h!4zRXjf9nvI#8)Cg|kdnaxoqBtDLY>2hj=7meulRz!Wpn3PfS8w`;!bIeaglFL}4@@hej9|3!hsZ_m1()qPYy|bAg->u>O!XBkxRARCadbwdzWwifte0=Z=&FU8?9P<}0w$hmS;}`XOK-{tdCK{*k9cKOsuYq%L2{ehb)0xI1m4riIP#OzHp2+2WLQeA-zJXH}6G)|?5~Ven#e>Lkj<8WtXe1IA3MR0laAv15UM04(g{F{Ks)8J1%pUc|FHB4q^u`VwCT`7kLWL}XuUC%!!$@ClcDF%3O>9`!QbLVQdk|xAZQgi6cke<6o3lynY^yv^&T;3Qd*W60jX_Lo*4C`Mh4?PFg%Tl{l*;A5<A`nDn__A=drv#O?;${na)Z7^-9@s|@%xn1?lmuwK7l%^JKYGzrVyG%fDj5Iegj@z<B=+DD4V;_M1d@rOW@@F3dN!=(D%s6<!U$p+hdBVxQqLrEdYryC@A#a5`V=WB`+0WEw_|_CP*ldq#$zTTG-|V0eFnRj?biV+A+bdda($MqxwCGX!T*SrNs3sma$K4RTcVc@|L~w#_Zi{lI4U>2x5zGEp5=+kqxLGL+>9Jk?<C#xW6qT6fbV7N%-O_^FEzykyJm!crfi?akUY|c#z`tVVH=fqmUr<eRGo_-O{PFe2m4)N>@*JWGyT#t8E3t3>68$Q*0)8x}PVhlzd{(0g>XN<vnn;XHoa)Tg%g90vDvnqIGX5t9X<{jfs|g*KL6EC|SJJQd(`-JkYHv%Wc-NYHE5C+ufUoW()^Btv1^L+Dp{@`oPwRcw-LVx`qKvgopTXi2S`pKhZ{JzW`>eUNotF6aSW5;}(P|%<MOe_7ES&E3?x~KZIP}(nRiX7jAJfca>rjO<m&3(2UD>4c9ypj3{U5?cgyz@kgPfI99`>%MUvUy+fgEJRz(NmSF`|nf8=S2>cG^;v4p(6e*li<c1<61Bc<UE(}3d#J5B#H&*4Y$!sR_j3jhA`mA)!RmBv!tCkk?(R<=;+M}IEmVJbhhFyysw3fR!rDB_{=<>ajSW7z@m4VQ)uKe59(m~gx?i(WCwbibrPHLlZSqrS}of1a6;#flW&m605y0@w_+O|;?9k3=T*bFEt53s=#r2FG|T1EjJ|DwD5Y;UXOhPIX3$Np_MfvTA{UD-)dvw%RnkS6@yU@6XhxK;_blP)?H_n<s>JcDVbklJSO0xfo!qRK#5_l1=}=vo+-hRB2*Yzm{iTeappzaE#ha@SSLqir@g;9PaahzJP(g&eY`U_pLcLy7~Pb+6Dup}}8`7c?qrlJGz3(#iqGd*6c>G}C2B!T$Zp1mmSbb5EIg7p+@CTRq8T#CzI?Sk$!)sItR@zTr4RS?^ZUooE$$sqJ>!r$%@KP+Sz&RXg;w&2=01`5H(vJhH4(y_#EDtE}(Iyy-Vi!46TFOunli&4UWl(88=KDfiW6@(pe)B)tQJd^OKih2GgD+{JBWfI@y9__|%ePS~R9D2%q-qn-9>*9}PAt%E@c)`+p&&aoj0Nx%LUg4zUZObzd1SfV||kt3x4XrfI9$rOp}Xt#M-d}|Hb&}ZvMO@ubY-Hn}wV=ugzHX~ikhJeH}>1D<f{Y~%(bV-=mV!D-?>dTkmOJz@e7UJdK@f@1$HDUzWv0<-lE4hrKy!?2BdAeX*Dx3N!@Bu~0>5cWUA;~IVNc|ne=K)YIU{(4EeqN+T5+Rl(VGWMh(pp<an|M|o4W6I`G0>o~hT8xA-(Ijy1|osq=JwWB>tAROH(?LMoxN7*sr8V#i(hSpPj{d1iG2zY!b}&h6TgVi=Ak;}X1Xx0vPGjZiRu;zr{jpPAtyzWj{%5*aXPM2Ky<h)(#8mXMB~@;F_2Te*f;!aNp@Zt#(bCWp)yAe(IT+P_C`x>*8N$HM0#+w>~LA4T6123^7zh^G<B@%pda!@;mA2Hi-|Us7(>Wk{`LPXOB;|P#-O`lfSgRUi5VN)f_<O8y0_h9WI#9*?mMn7#x~{X65LqD*R{VN1ZJ!PR08$s8IsQPrN|Qg`K=vr`~Y<jJmPq@jmw=!ZLL*V@%3$2iFV#t`r%6DQ8d)HS5pDnUZc4G%^=~+Rr-{~xZgkvK;Xm;Va*VB?#>HtW$!xYcYpA1dDo`d72sIwuI1(`GQ9qiK#PTA2T&YsSlxcoeEE0%Y($smT6R|#tmlOC_ui_myql|$w@K8(?U35hG?*o$`snNO)eZCyzH^=;=vK?AXE+k?2S@3Ob5L8t$kO;qjyjT^E2q>f8Jtn`CaYw{XgJQ%y;WY+Ls?d-O*ZiFNBa7f+=5hzlu^?}32Eegl$Qm^`S2^*+a=+Fo%$x<JwQ#XLE7;<(5eduHd@pIoxnQ89OcG!-s31Gvpti3Thw91D!2@wV+ALd8JQUIbIZM0-3v;}uAwTWa#nVs)3i`F6&<4_R){eMunA=qXOZO3$JylZ1YHW^o~PNX8DTu%yz~N!a6Ci~-1h!HzL8(^F>~c2{DhUTa(YZjsqmd+=49rLm1W=!2%KyG4^9f5Km'
 
-# ---- Added WI System Gap Analysis: original analytical/report module embedded ----
+# ---- WI System Gap Analysis: original analysis module embedded ----
 import types as _gap_types
-_gap_module = _gap_types.ModuleType("wi_system_gap_analysis")
-exec(compile(_zlib.decompress(_base64.b85decode(GAP_PAYLOAD)).decode("utf-8"),
-             "<embedded WI_System_Gap_Analysis.py>", "exec"), _gap_module.__dict__)
-GAP = _gap_module
+from concurrent.futures import ThreadPoolExecutor
+import os as _gap_os
+GAP = _gap_types.ModuleType("wi_system_gap_analysis")
+exec(compile(_zlib.decompress(_base64.b85decode(GAP_PAYLOAD)).decode(),
+             "<embedded WI_System_Gap_Analysis.py>", "exec"), GAP.__dict__)
 
 def _gap_facility_key(cps, manifold):
     fac = GAP.normal_facility(cps)
@@ -1046,14 +1047,12 @@ def _gap_facility_key(cps, manifold):
     return fac, key
 
 @st.cache_data(show_spinner=False)
-def _gap_inputs(data: bytes, cfg_key: str):
+def _gap_inputs(data, cfg_key):
     cfg = _cfg_from_key(cfg_key)
     raw = load_frames(data)
-    # Use the SAME workbook and the SAME forecast's well/event profile.
     res = run_forecast(data, cfg_key)
-    profile = res["profile"].copy()
+    profile = res["profile"]
     mapping = res["mapping"].drop_duplicates("WELL_NAME")
-    # Sum event-class contributions for a well on a given day.
     wells = profile.groupby(["DATE", "WELL_NAME"], as_index=False).agg(
         rmt=("RMT_TARG", lambda x: x.sum(min_count=1)),
         oe=("RMT_OE", lambda x: x.sum(min_count=1)),
@@ -1065,43 +1064,33 @@ def _gap_inputs(data: bytes, cfg_key: str):
     wells["facility"] = [k[0] for k in keys]
     wells["manifold"] = [k[1] for k in keys]
     wells = wells.rename(columns={"WELL_NAME": "Well", "DATE": "date"})
-    # Forecast rates and capacities are mbd; gap engine works in bbl/day.
     for col in ["rmt", "oe", "capacity", "agreed"]:
         wells[col] = pd.to_numeric(wells[col], errors="coerce") * 1000.
     wells["eff"] = 1.0
     wells["Reservoir"] = wells["Reservoir"].fillna("Unspecified")
-    # Original FACILITIES sheet, not a new CSV. CAP is mbd.
     fac_raw = raw["FACILITIES"].copy()
     if "Manifold" not in fac_raw:
         fac_raw["Manifold"] = ""
     fac_raw["DATE"] = pd.to_datetime(fac_raw["DATE"], errors="coerce").fillna(cfg.start_date)
     facilities = GAP.prepare_facilities(fac_raw, units="mbd")
-    # Facility schedules can begin after the forecast start; preserve actual dates
-    # and report missing capacity rather than inventing a value.
     return wells, facilities
 
-def _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis, plant_oe=1.0):
+def _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis, plant_oe):
     daily = wells[wells.date.eq(pd.Timestamp(date))].copy()
     if daily.empty:
-        raise ValueError("No well profile on this date within the app forecast horizon.")
+        raise ValueError("No well profile on the selected date.")
     table, total, audit, unknown = GAP.calculate(
         daily, facilities, date, missing=missing, scenario=scenario,
         efficiency=efficiency, gap_basis=gap_basis)
-    # Apply plant efficiency ONLY to the post-plant injection column.
-    # IIC stays pre-plant; this matches the original forecast constraint chain.
     table["INJ_RATE @ OE"] *= plant_oe
     total["INJ_RATE @ OE"] *= plant_oe
     return table, total, audit, unknown
 
 @st.cache_data(show_spinner="Calculating system gap period averages...", max_entries=3)
 def _gap_period(data, cfg_key, start, end, missing, scenario, efficiency, gap_basis):
-    from concurrent.futures import ThreadPoolExecutor
-    import os
     wells, facilities = _gap_inputs(data, cfg_key)
     plant_oe = _cfg_from_key(cfg_key).plant_oe
     dates = pd.date_range(start, end, freq="D")
-    # Group once rather than filtering the entire daily well-profile table
-    # for every calendar day. Independent days can be evaluated concurrently.
     grouped = {pd.Timestamp(day): group for day, group in wells.groupby("date", sort=False)}
     def calculate_day(day):
         day = pd.Timestamp(day)
@@ -1116,7 +1105,7 @@ def _gap_period(data, cfg_key, start, end, missing, scenario, efficiency, gap_ba
         table["DATE"] = day
         total["DATE"] = day
         return table, total, audit, unknown, GAP.reservoir_summary(audit)
-    workers = min(6, os.cpu_count() or 2, len(dates))
+    workers = min(6, _gap_os.cpu_count() or 2, len(dates))
     with ThreadPoolExecutor(max_workers=workers) as pool:
         outputs = list(pool.map(calculate_day, dates))
     tables, totals, audits, unknowns, reservoirs = zip(*outputs)
@@ -1131,89 +1120,173 @@ def _gap_period(data, cfg_key, start, end, missing, scenario, efficiency, gap_ba
          "NETWORK_POTENTIAL", "WELL_GAP_LOSS"]].mean()
     return average, avg_total, daily, trend, audits[-1], unknowns[-1], reservoir_average
 
-def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
+# The well export allocates the ORIGINAL forecast cascade, not the separate
+# gap-analysis model. This guarantees agreement with the displayed field totals.
+WELL_EXPORT_COLUMNS = ["RMT", "RMT_OE", "Well Cap", "Agreed",
+                       "Manifold Constrained", "CPS Constrained", "Final IIC"]
+
+@st.cache_data(show_spinner="Preparing well-by-well averages...", max_entries=5)
+def _well_period_average(data, cfg_key, start, end):
+    res = run_forecast(data, cfg_key)
+    cfg = _cfg_from_key(cfg_key)
+    begin, finish = pd.Timestamp(start), pd.Timestamp(end)
+    well = res["well"].loc[lambda x: x.DATE.between(begin, finish)].copy()
+    manifold = res["manifold"].loc[lambda x: x.DATE.between(begin, finish)]
+    cps = res["cps"].loc[lambda x: x.DATE.between(begin, finish)]
+    field = res["field"].loc[lambda x: x.DATE.between(begin, finish)]
+    if well.empty or field.empty:
+        raise ValueError("No forecast data in the selected date range.")
+    n_days = len(pd.date_range(begin, finish, freq="D"))
+    # Original model's manifold cap is applied to the aggregate of the wells.
+    # Allocate the resulting rate to each well in proportion to its agreed rate.
+    man = manifold[["DATE", "FAC_MANIFOLD", "TOTAL_SUBSURFACE_AGREED",
+                    "TOTAL_IIC_TARGET"]].rename(columns={
+                        "TOTAL_SUBSURFACE_AGREED": "_man_agreed",
+                        "TOTAL_IIC_TARGET": "_man_constrained"})
+    well = well.merge(man, on=["DATE", "FAC_MANIFOLD"], how="left", validate="many_to_one")
+    well["Manifold Constrained"] = np.where(
+        well["_man_agreed"].gt(0),
+        well["TOTAL_SUBSURFACE_AGREED"] * well["_man_constrained"] /
+        well["_man_agreed"].replace(0, np.nan), 0.0)
+    # Second stage: allocate each CPS constraint in proportion to the well's
+    # rate after its manifold constraint, not its unconstrained target.
+    stations = cps[["DATE", "CPS", "TOTAL_IIC_TARGET", "TOTAL_IIC_END"]].rename(
+        columns={"TOTAL_IIC_TARGET": "_cps_before", "TOTAL_IIC_END": "_cps_after"})
+    well = well.merge(stations, on=["DATE", "CPS"], how="left", validate="many_to_one")
+    well["CPS Constrained"] = np.where(
+        well["_cps_before"].gt(0),
+        well["Manifold Constrained"] * well["_cps_after"] /
+        well["_cps_before"].replace(0, np.nan), 0.0)
+    # Final IIC is the post-plant OE rate, equivalent to AWP&B injection.
+    well["Final IIC"] = well["CPS Constrained"] * cfg.plant_oe
+    well = well.rename(columns={
+        "TOTAL_RMT": "RMT", "TOTAL_RMT_OE": "RMT_OE",
+        "TOTAL_WELL_CAPACITY": "Well Cap",
+        "TOTAL_SUBSURFACE_AGREED": "Agreed"})
+    # Daily sums / calendar-day count (not the mean of observed well rows).
+    # Wells commissioned mid-period therefore contribute zero before start.
+    keys = ["WELL_NAME", "Reservoir", "CPS", "Manifold"]
+    out = well.groupby(keys, dropna=False, as_index=False)[WELL_EXPORT_COLUMNS].sum()
+    out[WELL_EXPORT_COLUMNS] = out[WELL_EXPORT_COLUMNS] / n_days
+    out = out.sort_values(keys, na_position="last").reset_index(drop=True)
+    expected = pd.Series({
+        "RMT": field["TOTAL_RMT"].mean(),
+        "RMT_OE": field["TOTAL_RMT_OE"].mean(),
+        "Well Cap": field["TOTAL_WELL_CAPACITY"].mean(),
+        "Agreed": field["TOTAL_SUBSURFACE_AGREED"].mean(),
+        "Manifold Constrained": field["TOTAL_IIC_TARGET"].mean(),
+        "CPS Constrained": field["TOTAL_IIC_END"].mean(),
+        "Final IIC": field["AWPB_INJECTION"].mean()})
+    actual = out[WELL_EXPORT_COLUMNS].sum()
+    check = pd.DataFrame({"Metric": WELL_EXPORT_COLUMNS,
+                          "Forecast total (mbd)": expected.reindex(WELL_EXPORT_COLUMNS).values,
+                          "Sum of wells (mbd)": actual.reindex(WELL_EXPORT_COLUMNS).values})
+    check["Difference (mbd)"] = check["Sum of wells (mbd)"] - check["Forecast total (mbd)"]
+    return out, check
+
+def _well_export_ui(data, cfg, start, end):
+    st.subheader("Well-by-well period average export")
+    st.caption("Each well is averaged across every calendar day in the selected period. "
+               "Manifold and CPS constraints are distributed proportionally at each "
+               "stage; Final IIC includes Plant OE. Rates are mbd.")
+    try:
+        detail, check = _well_period_average(data, _cfg_key(cfg), start, end)
+        tolerance = 1e-6
+        if check["Difference (mbd)"].abs().max() > tolerance:
+            st.error("Well totals do not reconcile with the forecast. "
+                     "Download is disabled to prevent inconsistent results.")
+            st.dataframe(check, width="stretch", hide_index=True)
+            return
+        with st.expander("Well export reconciliation (all seven metrics match)"):
+            st.dataframe(check.round(6), width="stretch", hide_index=True)
+        st.download_button("Download well-by-well average (Excel)",
+                           GAP.excel_bytes({"Well averages mbd": detail,
+                                            "Reconciliation mbd": check}),
+                           file_name=f"WI_Well_Average_{start}_{end}.xlsx",
+                           mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                           key="dl_well_period", type="primary")
+    except (ValueError, KeyError, pd.errors.MergeError) as exc:
+        st.error(f"Cannot create reconciled well export: {exc}")
+
+def tab_system_gap(data, cfg):
     st.header("Water Injection - System Gap Analysis")
-    st.caption("Uses the existing uploaded Excel workbook, forecast well profiles, "
-               "facility CAP schedule and mapping. No separate CSV uploads. "
-               "Rates are mbd in reports and bbl/day in well audits.")
+    st.caption("Uses the existing workbook and the app's daily well profiles; no extra uploads.")
     with st.expander("Calculation rules and workbook mapping"):
-        st.write("RMT_TARG -> RMT target; RMT_OE -> RMT+OE; WELL_CAP -> "
-                 "BMT-equivalent well capacity; AGREED_TARG -> agreed target. "
-                 "FACILITIES CAP supplies dated manifold and CPS limits. "
-                 "Well events and decline are already included in the app's daily profiles.")
-        st.warning("The workbook does not contain a separate BMT constrained-rate "
-                   "assessment. WELL_CAP is used as its proxy; results are modelled "
-                   "system gaps, not an independent BMT audit. PWRI requires explicit "
-                   "PWRI facility limits in FACILITIES.")
-    a, b, c, d = st.columns(4)
+        st.write("RMT_TARG / RMT_OE / WELL_CAP / AGREED_TARG come from the existing "
+                 "forecast. FACILITIES supplies manifold and CPS limits. "
+                 "WELL_CAP is a proxy for a separate BMT capacity assessment.")
+    a,b,c,d = st.columns(4)
     missing = a.selectbox("Missing well capacity", ["Exclude and flag", "Treat as zero", "Stop analysis"], key="gap_missing")
     scenario = b.selectbox("Injection scenario", ["Agreed Target", "RMT+OE"], key="gap_scenario")
     gap_basis = c.selectbox("Well gap basis", ["RMT+OE", "RMT Target"], key="gap_basis")
-    efficiency = d.checkbox("Apply additional well efficiency", value=False, key="gap_efficiency",
-                            help="Off by default to avoid double-counting operating efficiency.")
+    efficiency = d.checkbox("Additional well efficiency", False, key="gap_efficiency")
     try:
         wells, facilities = _gap_inputs(data, _cfg_key(cfg))
         dates = pd.DatetimeIndex(wells.date.unique()).sort_values()
         if dates.empty:
-            st.warning("No forecast well profiles available.")
+            st.warning("No well profiles available.")
             return
         forecast_tab, snapshot_tab = st.tabs(["Period average (matches Outputs)", "Single-date gap analysis"])
+        with forecast_tab:
+            st.caption("The existing daily profiles already include events and decline. "
+                       "INJ_RATE @ OE includes the sidebar Plant OE.")
+            with st.form("gap_period_form"):
+                left,right = st.columns(2)
+                start = left.date_input("Period start", value=max(dates[0].date(),
+                    pd.Timestamp(f"{cfg.report_year}-01-01").date()),
+                    min_value=dates[0].date(), max_value=dates[-1].date())
+                end = right.date_input("Period end", value=min(dates[-1].date(),
+                    pd.Timestamp(f"{cfg.report_year}-12-31").date()),
+                    min_value=dates[0].date(), max_value=dates[-1].date())
+                go = st.form_submit_button("Run period average analysis")
+            if end < start:
+                st.error("End must not precede start.")
+            else:
+                field = run_forecast(data, _cfg_key(cfg))["field"]
+                period_field = field[field.DATE.between(pd.Timestamp(start), pd.Timestamp(end))]
+                if not period_field.empty:
+                    st.subheader("Forecast constraint chain: period daily averages (mbd)")
+                    for col, metric in zip(st.columns(5), CHAIN):
+                        col.metric(charts.LABELS.get(metric, metric),
+                                   f"{period_field[metric].mean():,.1f}")
+                    st.caption("These figures come directly from the Outputs cascade. "
+                               "The separate gap model can differ in routing assumptions.")
+                    _well_export_ui(data, cfg, start, end)
+                settings = (data, _cfg_key(cfg), start, end, missing, scenario, efficiency, gap_basis)
+                if go:
+                    if (pd.Timestamp(end)-pd.Timestamp(start)).days > 365:
+                        st.error("Select a period of up to 366 days for the gap analysis.")
+                    else:
+                        try:
+                            result = _gap_period(*settings)
+                            st.session_state["gap_period_result"] = result
+                            st.session_state["gap_period_settings"] = settings
+                        except (ValueError, KeyError) as exc:
+                            st.error(str(exc))
+                if st.session_state.get("gap_period_settings") == settings:
+                    avg,total,daily,trend,audit,unknown,reservoir = st.session_state["gap_period_result"]
+                    st.line_chart(trend.set_index("DATE")[["RMT_OE", "WELL_CAPACITY", "AGREED_TARGET", "IIC"]])
+                    GAP.show_report(st, avg, total, f"Average gap analysis {start} to {end}", audit, unknown,
+                                    {"Daily manifold mbd": daily, "Daily system mbd": trend,
+                                     "Average reservoir mbd": reservoir}, gap_basis=gap_basis)
+                elif "gap_period_result" in st.session_state:
+                    st.info("Inputs changed. Run the period analysis again to refresh.")
         with snapshot_tab:
             date = st.date_input("Analysis date", value=dates[-1].date(),
                                  min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_date")
-            table, total, audit, unknown = _gap_snapshot(wells, facilities, date, missing, scenario, efficiency, gap_basis, cfg.plant_oe)
+            table,total,audit,unknown = _gap_snapshot(wells, facilities, date,
+                missing, scenario, efficiency, gap_basis, cfg.plant_oe)
             GAP.show_report(st, table, total, f"Gap analysis {date}", audit, unknown, gap_basis=gap_basis)
             if st.checkbox("Compare with another date", key="gap_compare"):
                 other = st.date_input("Comparison date", value=dates[0].date(),
-                                      min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_other")
-                old, _, _, _ = _gap_snapshot(wells, facilities, other, missing, scenario, efficiency, gap_basis, cfg.plant_oe)
-                diff = table.set_index(["CPS", "Manifold"])[GAP.METRICS].subtract(
-                    old.set_index(["CPS", "Manifold"])[GAP.METRICS], fill_value=0).reset_index()
+                    min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_other")
+                old,_,_,_ = _gap_snapshot(wells, facilities, other, missing, scenario,
+                                         efficiency, gap_basis, cfg.plant_oe)
+                diff = table.set_index(["CPS","Manifold"])[GAP.METRICS].subtract(
+                    old.set_index(["CPS","Manifold"])[GAP.METRICS], fill_value=0).reset_index()
                 st.dataframe(diff, width="stretch", hide_index=True)
                 st.download_button("Download date comparison CSV", diff.to_csv(index=False).encode("utf-8-sig"),
                                    "Date_Comparison.csv", "text/csv", key="gap_date_csv")
-        with forecast_tab:
-            st.caption("Period averages use the existing app's daily profiles, "
-                       "including scheduled events and well decline. No second decline is applied. "
-                       "INJ_RATE @ OE includes the sidebar Plant OE.")
-            with st.form("gap_period_form"):
-                left, right = st.columns(2)
-                start = left.date_input("Period start", value=max(dates[0].date(), pd.Timestamp(f"{cfg.report_year}-01-01").date()),
-                                        min_value=dates[0].date(), max_value=dates[-1].date())
-                end = right.date_input("Period end", value=min(dates[-1].date(), pd.Timestamp(f"{cfg.report_year}-12-31").date()),
-                    min_value=dates[0].date(), max_value=dates[-1].date())
-                go = st.form_submit_button("Run period average analysis")
-            # Reconciliation uses the exact same field cascade as Outputs.
-            field = run_forecast(data, _cfg_key(cfg))["field"]
-            period_field = field[field.DATE.between(pd.Timestamp(start), pd.Timestamp(end))]
-            if not period_field.empty:
-                st.subheader("Forecast constraint chain: period daily averages (mbd)")
-                chain_cols = st.columns(5)
-                for col, metric in zip(chain_cols, CHAIN):
-                    col.metric(charts.LABELS.get(metric, metric), f"{period_field[metric].mean():,.1f}")
-                st.caption("These five numbers are calculated directly from the Outputs engine. "
-                           "For the full reporting year they match Outputs exactly. "
-                           "The standalone gap-engine IIC can differ because its "
-                           "routing and efficiency assumptions are not identical.")
-            settings = (data, _cfg_key(cfg), start, end, missing, scenario, efficiency, gap_basis)
-            if go:
-                if end < start or (pd.Timestamp(end) - pd.Timestamp(start)).days > 365:
-                    st.error("Select an ordered period of up to 366 days.")
-                else:
-                    try:
-                        result = _gap_period(*settings)
-                        st.session_state["gap_period_result"] = result
-                        st.session_state["gap_period_settings"] = settings
-                    except (ValueError, KeyError) as exc:
-                        st.error(str(exc))
-            if st.session_state.get("gap_period_settings") == settings:
-                avg, total, daily, trend, audit, unknown, reservoir = st.session_state["gap_period_result"]
-                st.line_chart(trend.set_index("DATE")[["RMT_OE", "WELL_CAPACITY", "AGREED_TARGET", "IIC"]])
-                GAP.show_report(st, avg, total, f"Average gap analysis {start} to {end}", audit, unknown,
-                                {"Daily manifold mbd": daily, "Daily system mbd": trend,
-                                 "Average reservoir mbd": reservoir}, gap_basis=gap_basis)
-            elif "gap_period_result" in st.session_state:
-                st.info("Inputs or period changed. Run the analysis again to refresh.")
     except (ValueError, KeyError, pd.errors.ParserError) as exc:
         st.error(str(exc))
 
