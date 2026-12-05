@@ -1137,7 +1137,7 @@ def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
         if dates.empty:
             st.warning("No forecast well profiles available.")
             return
-        snapshot_tab, forecast_tab = st.tabs(["Date / historical gap analysis", "Forecast / period average"])
+        forecast_tab, snapshot_tab = st.tabs(["Period average (matches Outputs)", "Single-date gap analysis"])
         with snapshot_tab:
             date = st.date_input("Analysis date", value=dates[-1].date(),
                                  min_value=dates[0].date(), max_value=dates[-1].date(), key="gap_date")
@@ -1157,12 +1157,23 @@ def tab_system_gap(data: bytes, cfg: ForecastConfig) -> None:
                        "including scheduled events and well decline. No second decline is applied.")
             with st.form("gap_period_form"):
                 left, right = st.columns(2)
-                start = left.date_input("Period start", value=dates[0].date(),
+                start = left.date_input("Period start", value=max(dates[0].date(), pd.Timestamp(f"{cfg.report_year}-01-01").date()),
                                         min_value=dates[0].date(), max_value=dates[-1].date())
-                end = right.date_input("Period end", value=min(dates[-1].date(),
-                    (dates[0] + pd.Timedelta(days=364)).date()),
+                end = right.date_input("Period end", value=min(dates[-1].date(), pd.Timestamp(f"{cfg.report_year}-12-31").date()),
                     min_value=dates[0].date(), max_value=dates[-1].date())
                 go = st.form_submit_button("Run period average analysis")
+            # Reconciliation uses the exact same field cascade as Outputs.
+            field = run_forecast(data, _cfg_key(cfg))["field"]
+            period_field = field[field.DATE.between(pd.Timestamp(start), pd.Timestamp(end))]
+            if not period_field.empty:
+                st.subheader("Forecast constraint chain: period daily averages (mbd)")
+                chain_cols = st.columns(5)
+                for col, metric in zip(chain_cols, CHAIN):
+                    col.metric(charts.LABELS.get(metric, metric), f"{period_field[metric].mean():,.1f}")
+                st.caption("These five numbers are calculated directly from the Outputs engine. "
+                           "For the full reporting year they match Outputs exactly. "
+                           "The standalone gap-engine IIC can differ because its "
+                           "routing and efficiency assumptions are not identical.")
             settings = (data, _cfg_key(cfg), start, end, missing, scenario, efficiency, gap_basis)
             if go:
                 if end < start or (pd.Timestamp(end) - pd.Timestamp(start)).days > 365:
