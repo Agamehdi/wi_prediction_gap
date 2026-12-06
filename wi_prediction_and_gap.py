@@ -1035,50 +1035,44 @@ exec(compile(_zlib.decompress(_base64.b85decode(GAP_PAYLOAD)).decode(),
              '<embedded WI_System_Gap_Analysis.py>', 'exec'), GAP.__dict__)
 
 @st.cache_data(show_spinner=False)
-def _gap_data(data, cfg_key):
-    cfg = _cfg_from_key(cfg_key)
-    res = run_forecast(data, cfg_key)
-    p = res['profile']
-    mapping = res['mapping'].drop_duplicates('WELL_NAME')
-    w = p.groupby(['DATE','WELL_NAME'],as_index=False).agg(
-        rmt=('RMT_TARG','sum'),oe=('RMT_OE','sum'),
-        capacity=('WELL_CAP','sum'),agreed=('AGREED_TARG','sum'))
-    w = w.merge(mapping[['WELL_NAME','CPS','Manifold','Reservoir']],on='WELL_NAME',how='left')
-    w['facility'] = w.CPS.map(GAP.normal_facility)
-    w['manifold'] = [GAP.normal_manifold(str(f)+'_'+str(m)) for f,m in zip(w.facility,w.Manifold)]
-    w = w.rename(columns={'DATE':'date','WELL_NAME':'Well'})
-    for c in ['rmt','oe','capacity','agreed']:
-        w[c] = w[c]*1000.
-    w['eff'] = 1.
-    w['Reservoir'] = w.Reservoir.fillna('Unspecified')
-    raw = load_frames(data)['FACILITIES'].copy()
-    if 'Manifold' not in raw: raw['Manifold']=''
-    raw['DATE'] = pd.to_datetime(raw.DATE,errors='coerce').fillna(cfg.start_date)
-    facilities = GAP.prepare_facilities(raw,units='mbd')
-    return w,facilities
+def _gap_data(data,key):
+    cfg=_cfg_from_key(key); res=run_forecast(data,key)
+    w=res['profile'].groupby(['DATE','WELL_NAME'],as_index=False).agg(
+        rmt=('RMT_TARG','sum'),oe=('RMT_OE','sum'),capacity=('WELL_CAP','sum'),agreed=('AGREED_TARG','sum'))
+    mapping=res['mapping'].drop_duplicates('WELL_NAME')
+    w=w.merge(mapping[['WELL_NAME','CPS','Manifold','Reservoir']],on='WELL_NAME',how='left')
+    w['facility']=w.CPS.map(GAP.normal_facility)
+    def manifold_key(f,m):
+        m=GAP.normal_manifold(str(f)+'_'+str(m))
+        return str(f)+'_'+m if str(f).startswith('PWRI') and not m.startswith(str(f)+'_') else m
+    w['manifold']=[manifold_key(f,m) for f,m in zip(w.facility,w.Manifold)]
+    w=w.rename(columns={'DATE':'date','WELL_NAME':'Well'})
+    for c in ['rmt','oe','capacity','agreed']:w[c]*=1000.
+    w['eff']=1.;w['Reservoir']=w.Reservoir.fillna('Unspecified')
+    raw=load_frames(data)['FACILITIES'].copy()
+    if 'Manifold' not in raw:raw['Manifold']=''
+    raw['DATE']=pd.to_datetime(raw.DATE,errors='coerce').fillna(cfg.start_date)
+    fac=GAP.prepare_facilities(raw,units='mbd')
+    return w,fac
 
 def _gap_day(w,fac,day,missing,scenario,basis,plant):
-    table,total,audit,unknown = GAP.calculate(w[w.date.eq(pd.Timestamp(day))].copy(),fac,day,
+    t,total,audit,unknown=GAP.calculate(w[w.date.eq(pd.Timestamp(day))].copy(),fac,day,
         missing=missing,scenario=scenario,gap_basis=basis)
-    table['INJ_RATE @ OE'] *= plant
-    total['INJ_RATE @ OE'] *= plant
-    return table,total,audit,unknown
+    t['INJ_RATE @ OE']*=plant;total['INJ_RATE @ OE']*=plant
+    return t,total,audit,unknown
 
 @st.cache_data(show_spinner='Calculating period gap averages...',max_entries=3)
 def _gap_average(data,key,start,end,missing,scenario,basis):
-    w,fac = _gap_data(data,key)
-    plant = _cfg_from_key(key).plant_oe
-    groups = {pd.Timestamp(k):v for k,v in w.groupby('date')}
-    dates = pd.date_range(start,end)
+    w,fac=_gap_data(data,key);plant=_cfg_from_key(key).plant_oe
+    groups={pd.Timestamp(k):v for k,v in w.groupby('date')}
+    dates=pd.date_range(start,end)
     def one(day):
-        t,total,audit,unknown = GAP.calculate(groups[pd.Timestamp(day)],fac,day,
+        t,total,audit,unknown=GAP.calculate(groups[pd.Timestamp(day)],fac,day,
             missing=missing,scenario=scenario,gap_basis=basis)
-        t['INJ_RATE @ OE'] *= plant
-        total['INJ_RATE @ OE'] *= plant
+        t['INJ_RATE @ OE']*=plant;total['INJ_RATE @ OE']*=plant
         t['DATE']=day;total['DATE']=day
         return t,total,audit,unknown,GAP.reservoir_summary(audit)
-    with ThreadPoolExecutor(max_workers=min(6,len(dates))) as pool:
-        results=list(pool.map(one,dates))
+    with ThreadPoolExecutor(max_workers=min(6,len(dates))) as pool:results=list(pool.map(one,dates))
     ts,totals,audits,unknowns,reservoirs=zip(*results)
     daily=pd.concat(ts,ignore_index=True)
     avg=daily.groupby(['CPS','Manifold'],as_index=False)[['Wells',*GAP.FORECAST_FIELDS,*GAP.QUALITY]].mean()
@@ -1109,8 +1103,7 @@ def _well_export(data,key,start,end):
     w['Final IIC']=w['CPS Constrained']*cfg.plant_oe
     w=w.rename(columns={'TOTAL_RMT':'RMT','TOTAL_RMT_OE':'RMT_OE',
         'TOTAL_WELL_CAPACITY':'Well Cap','TOTAL_SUBSURFACE_AGREED':'Agreed'})
-    keys=['WELL_NAME','Reservoir','CPS','Manifold']
-    out=w.groupby(keys,dropna=False,as_index=False)[WELL_COLS].sum()
+    out=w.groupby(['WELL_NAME','Reservoir','CPS','Manifold'],dropna=False,as_index=False)[WELL_COLS].sum()
     out[WELL_COLS]/=len(pd.date_range(begin,finish))
     expected=[field[x].mean() for x in ['TOTAL_RMT','TOTAL_RMT_OE','TOTAL_WELL_CAPACITY',
         'TOTAL_SUBSURFACE_AGREED','TOTAL_IIC_TARGET','TOTAL_IIC_END','AWPB_INJECTION']]
@@ -1167,7 +1160,7 @@ def tab_system_gap(data,cfg):
                     st.line_chart(trend.set_index('DATE')[['RMT_OE','WELL_CAPACITY','AGREED_TARGET','IIC']])
                     GAP.show_report(st,avg,total,f'Average gap analysis {start} to {end}',audit,unknown,
                         {'Daily manifold mbd':daily,'Daily system mbd':trend,'Average reservoir mbd':reservoir},gap_basis=basis)
-            else: st.error('End date must not precede start date.')
+            else:st.error('End date must not precede start date.')
         with day_tab:
             day=st.date_input('Analysis date',dates[-1].date(),min_value=dates[0].date(),max_value=dates[-1].date(),key='gap_day')
             t,total,audit,unknown=_gap_day(w,fac,day,missing,scenario,basis,cfg.plant_oe)
